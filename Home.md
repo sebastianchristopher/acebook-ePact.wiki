@@ -11,6 +11,6 @@ Afternoon: Independent research into Java datatypes etc.
 ```
 *Day two:
 ```
-TDD FizzBuzz
-TDD Airport challenge
+Morning: Independent work, consolidate understanding of basic java types and syntax (using exercism.io et al).
+Afternoon: Intro to J-Unit, TDD FizzBuzz, start TDD Airport challenge if time
 ```
