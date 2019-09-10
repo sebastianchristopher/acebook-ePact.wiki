@@ -16,6 +16,7 @@ Morning: Independent work, consolidate understanding of
 Afternoon: Intro to J-Unit, TDD FizzBuzz, start TDD Airport challenge if time
 ```
 RETRO:
+<<<<<<< HEAD
 ![retro1](./images/first_retro_rotate.jpg)
 
 Goals acheived:
@@ -26,4 +27,3 @@ Goals acheived:
 * Familiarize ourselves with Java through self-led learning
 * TDD the FizzBuzz kata in Java
 ```
-
