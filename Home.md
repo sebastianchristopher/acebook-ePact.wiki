@@ -16,14 +16,20 @@ Morning: Independent work, consolidate understanding of
 Afternoon: Intro to J-Unit, TDD FizzBuzz, start TDD Airport challenge if time
 ```
 RETRO:
-<<<<<<< HEAD
+
 ![retro1](./images/first_retro_rotate.jpg)
 
-Goals acheived:
+Goals achieved:
 ```
 * Install JDK and Maven
 * Set up IDE
 * Create and run a simple Hello World project
-* Familiarize ourselves with Java through self-led learning
+* Familiarise ourselves with Java through self-led learning
 * TDD the FizzBuzz kata in Java
 ```
+Difficulties encountered:
+```
+* "Pairing" in a three is quite difficult - look at ways of overcoming this in tomorrow's standup
+* Debugging - try to do a lot more printing for visibility
+```
+
