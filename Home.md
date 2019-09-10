@@ -9,8 +9,9 @@ Goal: Get comfortable and confident with Java syntax, data types, and testing wi
 Morning: Set-up, and TDD Hello World
 Afternoon: Independent research into Java datatypes etc.
 ```
-*Day two:
+* Day two:
 ```
-Morning: Independent work, consolidate understanding of basic java types and syntax (using exercism.io et al).
+Morning: Independent work, consolidate understanding of 
+         basic java types and syntax (using exercism.io et al).
 Afternoon: Intro to J-Unit, TDD FizzBuzz, start TDD Airport challenge if time
 ```
