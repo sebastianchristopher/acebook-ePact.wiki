@@ -37,7 +37,11 @@ Difficulties encountered:
 Goal: Get comfortable and confident with J-Unit, Mockito and Spark
 * Day one:
 ```
-Morning: Stand-up, Airport Challenge Pairing, Discussion about Afternoon Strategy, Plan to have more discussions 
-Afternoon: After-lunch Mocking knowledge-sharing discussion, Hello World in Spark
+Morning: Stand-up, Airport Challenge pairing, Pre-lunch check-in, Plan to have more discussions 
+Afternoon: After-lunch Mocking discussion, Hello World in Spark
 ```
+
+Hello World in Spark:
+
+![Hello World in Spark](https://i.imgur.com/GpPDXrM.png)
 
