@@ -4,5 +4,5 @@ ePact is Eloise, Paris, Alex, Chris and Tuyet. We are working with the Spark Jav
 
 [Pairer](https://github.com/sebastianchristopher/ePact_pairer)
 
-[Sprint cycles]()
+[Sprint cycles](https://github.com/sebastianchristopher/acebook-ePact/wiki/Sprints)
 
