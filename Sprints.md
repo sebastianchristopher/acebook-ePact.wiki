@@ -33,4 +33,11 @@ Difficulties encountered:
 * Debugging - try to do a lot more printing for visibility
 ```
 
+## Second two-day sprint
+Goal: Get comfortable and confident with J-Unit, Mockito and Spark
+* Day one:
+```
+Morning: Stand-up, Airport Challenge Pairing, Discussion about Afternoon Strategy, Plan to have more discussions 
+Afternoon: After-lunch Mocking knowledge-sharing discussion, Hello World in Spark
+```
 
