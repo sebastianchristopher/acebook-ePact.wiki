@@ -19,7 +19,7 @@
 - Discussion about primary and foreign keys
 - Tuyet asked how Alex’s code will be integrated with a database / whether it adheres to our MVC/database architecture
 
-<u>Parisa</u>
+<u>[Parisa](https://github.com/ParisaTork/CRUDSpark)</u>
 - Discussion about difference between array and array list - when we would use either - we chose to use array list, as it is more flexible as a data type
 - Mocking in ToDoListTest Test Class was demoed, using Mockito mocks
 - Talked about Hamcrest negate matchers (not) and how they wrap around existing matchers (contains)
