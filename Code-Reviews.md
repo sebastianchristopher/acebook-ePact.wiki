@@ -1,7 +1,8 @@
-## Code Review #1 (Sprint 2 - day 2) - Thursday 12 September - mid-afternoon
+## Code Review #1 - ToDoList app
+### Sprint 2, day 2 - Thursday 12 September - mid-afternoon
 
-ACTIONS: 
-- Eloise - All team members to share code on GitHub so we can further compare code in our own time
+**ACTIONS:**
+- Eloise - **All team members to share code** on GitHub so we can further compare code in our own time
 
 <u>Eloise and Tuyet</u>
 
