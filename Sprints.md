@@ -57,7 +57,7 @@ Understanding MVC in Java:
 
 [ToDoList app code review](https://github.com/sebastianchristopher/acebook-ePact/wiki/Code-Reviews)
 
-Retro: 
+RETRO: 
 
 ![Retro 1](https://i.imgur.com/Td2ZjX8l.jpg)
 ![Retro 2](https://i.imgur.com/vaK9S2Rl.jpg)
