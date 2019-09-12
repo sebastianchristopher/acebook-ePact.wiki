@@ -1,6 +1,8 @@
+![logo](./images/logo.png)
+
 Welcome to the acebook-ePact wiki!
 
-ePact is:
+ePact is comprised of:
 
 * [Eloise](https://github.com/EloisePrasad)
 
