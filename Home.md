@@ -2,15 +2,15 @@ Welcome to the acebook-ePact wiki!
 
 ePact is:
 
-[Eloise](https://github.com/EloisePrasad)
+* [Eloise](https://github.com/EloisePrasad)
 
-[Paris](https://github.com/ParisaTork)
+* [Paris](https://github.com/ParisaTork)
 
-[Alex](https://github.com/AlexWarwick01)
+* [Alex](https://github.com/AlexWarwick01)
 
-[Chris](https://github.com/sebastianchristopher)
+* [Chris](https://github.com/sebastianchristopher)
 
-[Tuyet](https://github.com/tuyetngo1)
+* [Tuyet](https://github.com/tuyetngo1)
 
 We are working with the Spark Java framework.
 
