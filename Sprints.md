@@ -43,5 +43,22 @@ Afternoon: After-lunch Mocking discussion, Hello World in Spark
 
 Hello World in Spark:
 
-![Hello World in Spark](https://i.imgur.com/GpPDXrM.png)
+![Hello World in Spark](https://i.imgur.com/GpPDXrMl.png)
 
+* Day two:
+```
+Morning: Stand-up, ToDoList app (CRUD/Spark/TDD) pairing
+Afternoon: ToDoList app code review, Retro
+```
+
+Understanding MVC in Java: 
+
+![Java MVC](https://i.imgur.com/84bW3UJl.jpg)
+
+[ToDoList app code review](https://github.com/sebastianchristopher/acebook-ePact/wiki/Code-Reviews)
+
+Retro: 
+
+![Retro 1](https://i.imgur.com/Td2ZjX8l.jpg)
+![Retro 2](https://i.imgur.com/vaK9S2Rl.jpg)
+![Retro 3](https://i.imgur.com/RJRYY0nl.jpg)
