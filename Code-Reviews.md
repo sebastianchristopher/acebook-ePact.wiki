@@ -12,7 +12,7 @@
 - Chris - refactoring tip - instead of create method in ToDo class, create can be refactored into a constructor, with content as a parameter variable - Alex demo-ed his code to show this refactor
 - Chris - another refactoring tip - Alex can refactor his code so that the parameter variables in his constructors are private
 
-<u>Alex</u>
+<u>[Alex](https://github.com/AlexWarwick01/CRUDSpark)</u>
 - ToDoList Class and ToDoListTest Test Class were demoed
 - Mocking in ToDoListTest Test Class was demoed, using Mockito mocks
 - For canHaveAnID etc, the method needs to be getid() - ‘get’ would get the data type
@@ -27,9 +27,9 @@
 - Discussion about mysterious compiler error (javac / sun)
 - Eloise asked if we can use / test / compile code in the intelliJ IDE, without internet
 
-<u>Chris</u>
+<u>[Chris](https://github.com/sebastianchristopher/toDoAppJava)</u>
 - All Classes and Test Classes were demoed
 - Mocking in ToDoListTest Test Class was demoed, using Mockito mocks
 - Chris - code tip - Set default values if you don’t want to apply parameter variables in your constructors to your code
 - Looking at things we can add to our wiki, by looking at previous cohorts’ wiki
-- Chris’ UML diagram for the ToDoList app was updated to reflect this discussion and to pass all business logic tests
+- Chris’ [UML diagram](https://github.com/sebastianchristopher/toDoAppJava) for the ToDoList app was updated to reflect this discussion and to pass all business logic tests
