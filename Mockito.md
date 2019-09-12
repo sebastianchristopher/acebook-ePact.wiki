@@ -44,4 +44,11 @@ Foo foo = mock(Foo.class);
 when(foo.value()).thenReturn("Bar");
 ```
 
+### Expect a method to be called
+```
+Airport heathrow = new Airport();
+Plane airForceOne = mock(Plane.class);
+heathrow.instructPlaneToLand(airForceOne);
+verify(airForceOne, times(1)).land();
+```
 # ...
