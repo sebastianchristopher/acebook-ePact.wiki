@@ -46,6 +46,8 @@
 </ul>
 </details>
 
+# Project Information
+- [Setup](https://github.com/sebastianchristopher/acebook-ePact/blob/master/README.md)
 
 # Team Tools
 - [Pairer](https://epact-pairer.herokuapp.com/)
@@ -54,7 +56,6 @@
 - [Code Reviews](https://github.com/sebastianchristopher/acebook-ePact/wiki/Code-Reviews)
 - [Retros](https://github.com/sebastianchristopher/acebook-ePact/wiki/Retros)
 - [Sprints](https://github.com/sebastianchristopher/acebook-ePact/wiki/Sprints)
-- [Setup](https://github.com/sebastianchristopher/acebook-ePact/blob/master/README.md)
 
 # Java-related Technologies
 - JUnit
