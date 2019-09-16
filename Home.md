@@ -1,22 +1,17 @@
-![logo](./images/logo.png)
+![ePact](https://raw.githubusercontent.com/wiki/sebastianchristopher/acebook-ePact/images/logo.png)
 
-Welcome to the acebook-ePact wiki!
+# Welcome to the **acebook-ePact** wiki!
+
+This is weeks 8 and 9 of our Makers Apprenticeship course, in which we work as teams in an unfamiliar language. In our case, this language is **Java** and we'll also be using several other technologies with it, such as the **Spark** framework.
 
 ePact is comprised of:
 
-* [Eloise](https://github.com/EloisePrasad)
+* [**E**loise](https://github.com/EloisePrasad)
 
-* [Paris](https://github.com/ParisaTork)
+* [**P**aris](https://github.com/ParisaTork)
 
-* [Alex](https://github.com/AlexWarwick01)
+* [**A**lex](https://github.com/AlexWarwick01)
 
-* [Chris](https://github.com/sebastianchristopher)
+* [**C**hris](https://github.com/sebastianchristopher)
 
-* [Tuyet](https://github.com/tuyetngo1)
-
-We are working with the Spark Java framework.
-
-[Pairer](https://epact-pairer.herokuapp.com) for assigning pairs.
-([Repo](https://github.com/sebastianchristopher/ePact_pairer) for Pairer.)
-
-[Sprint cycles](https://github.com/sebastianchristopher/acebook-ePact/wiki/Sprints)
+* [**T**uyet](https://github.com/tuyetngo1)
