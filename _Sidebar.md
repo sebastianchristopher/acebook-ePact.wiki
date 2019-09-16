@@ -1,17 +1,18 @@
-<summary><h1>Java Concepts</h1></summary>
+<summary>
+<h1>Java Concepts</h1></summary>
 <details>
 <br>
 <ul>
 <li>Abstract Classes</li>
 <li>Access Modifiers</li>
-<li>**Arrays and Array Lists**</li>
+<li><i>Arrays and Array Lists</i></li>
 <li>Autoboxing and Unboxing</li>
-<li>**Casting**</li>
-<li>**Classes**</li>
+<li><i>Casting</i></li>
+<li><i>Classes</i></li>
 <li>Collections</li>
-<li>**Constructors**</li>
-<li>**Control Flow**</li>
-<li>**Debugging in Java**</li>
+<li><i>Constructors</i></li>
+<li><i>Control Flow</i></li>
+<li><i>Debugging in Java</i></li>
 <li>Encapsulation</li>
 <li>Exceptions</li>
 <li>Generics</li>
@@ -19,26 +20,26 @@
 <li>Inner Classes</li>
 <li>Interfaces</li>
 <li>Java Networking</li>
-<li>**Keywords and Expressions**</li>
+<li><i>Keywords and Expressions<i></li>
 <li>Lambda Expressions</li>
 <li>Linked Lists</li>
-<li>**Logical Operators**</li>
-<li>**Loops**</li>
-<li>**Main Method**</li>
+<li><i>Logical Operators</i></li>
+<li><i>Loops</i></li>
+<li><i>Main Method</i></li>
 <li>Maps</li>
-<li>**Method Overloading</li>
-<li>**Methods**</li>
+<li><i>Method Overloading</li>
+<li><i>Methods</i></li>
 <li>Modules</li>
 <li>Naming Conventions in Java</li>
 <li>Polymorphism</li>
-<li>**Primitive Data Types**</li>
+<li><i>Primitive Data Types</i></li>
 <li>Regular Expressions</li>
 <li>Scope</li>
 <li>Sets and HashSets</li>
 <li>Streams</li>
 <li>This vs Super</li>
 <li>Threads<li>
-<li>**Variables**</li>
+<li><i>Variables</i></li>
 </ul>
 </details>
 
