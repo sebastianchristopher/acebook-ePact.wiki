@@ -32,7 +32,7 @@
 <li><i>Method Overloading</li>
 <li><i>Methods</i></li>
 <li>Modules</li>
-<li>Naming Conventions in Java</li>
+<li><i>Naming Conventions in Java</i></li>
 <li>Polymorphism</li>
 <li><i>Primitive Data Types</i></li>
 <li>Regular Expressions</li>
