@@ -26,19 +26,19 @@ Goals achieved:
 * Hello World in Spark
 * CRUD app in Spark (WIP)
 ```
-Difficulties encountered:
-```
-* Mocking and Stubbing (Mockito)
-* Being stuck on the Airport Challenge
-```
-
-![Retro 2](https://i.imgur.com/vaK9S2Rl.jpg)
-
 Next goals:
 ```
 * Finish Spark CRUD app with DB integration
 * JSON hello world
 * Review Trello card board for Acebook
+```
+
+![Retro 2](https://i.imgur.com/vaK9S2Rl.jpg)
+
+Difficulties encountered:
+```
+* Mocking and Stubbing (Mockito)
+* Being stuck on the Airport Challenge
 ```
 
 ![Retro 3](https://i.imgur.com/RJRYY0nl.jpg)
