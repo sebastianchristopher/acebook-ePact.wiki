@@ -39,10 +39,11 @@
 <li>Sets and HashSets</li>
 <li>Streams</li>
 <li>This vs Super</li>
-<li>Threads<li>
+<li>Threads</li>
 <li><i>Variables</i></li>
 </ul>
 </details>
+
 
 # Team Tools
 - [Pairer](https://epact-pairer.herokuapp.com/)
