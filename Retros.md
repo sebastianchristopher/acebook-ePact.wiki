@@ -1,4 +1,4 @@
-# Retro - Sprint #1
+# Retro - [Sprint #1](#sprint1)
 
 ![retro1](https://raw.githubusercontent.com/wiki/sebastianchristopher/acebook-ePact/images/first_retro_rotate.jpg)
 
@@ -16,9 +16,9 @@ Difficulties encountered:
 * Debugging - try to do a lot more printing for visibility
 ```
 
-# Retro - Sprint #2
+# Retro - [Sprint #2](#sprint2)
 
-![Retro 1](https://i.imgur.com/Td2ZjX8l.jpg) 
+![Retro 2 - part 1](https://i.imgur.com/Td2ZjX8l.jpg) 
 
 Goals achieved:
 ```
@@ -33,7 +33,7 @@ Next goals:
 * Review Trello card board for Acebook
 ```
 
-![Retro 2](https://i.imgur.com/vaK9S2Rl.jpg)
+![Retro 2 - part 2](https://i.imgur.com/vaK9S2Rl.jpg)
 
 Difficulties encountered:
 ```
@@ -41,7 +41,7 @@ Difficulties encountered:
 * Being stuck on the Airport Challenge
 ```
 
-![Retro 3](https://i.imgur.com/RJRYY0nl.jpg)
+![Retro 2 - part 3](https://i.imgur.com/RJRYY0nl.jpg)
 
 Do more of:
 ```
