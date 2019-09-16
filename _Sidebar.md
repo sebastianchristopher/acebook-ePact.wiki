@@ -27,7 +27,7 @@
 <li>Linked Lists</li>
 <li><i>Logical Operators</i></li>
 <li><i>Loops</i></li>
-<li><i>Main Method</i></li>
+<li><i>Main() Method</i></li>
 <li>Maps</li>
 <li><i>Method Overloading</li>
 <li><i>Methods</i></li>
