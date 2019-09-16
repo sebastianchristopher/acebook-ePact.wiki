@@ -13,13 +13,14 @@
 <li>Collections</li>
 <li><i>Constructors</i></li>
 <li><i>Control Flow</i></li>
+<li><a href="https://github.com/sebastianchristopher/toDoAppJava/wiki/Data-Access-Objects">Data Access Objects</a></li>
 <li><i>Debugging in Java</i></li>
 <li>Encapsulation</li>
 <li>Exceptions</li>
 <li>Generics</li>
 <li>Inheritance</li>
 <li>Inner Classes</li>
-<li>Interfaces</li>
+<li><a href="https://github.com/sebastianchristopher/toDoAppJava/wiki/Interfaces">Interfaces</a></li>
 <li>Java Networking</li>
 <li><i>Keywords and Expressions<i></li>
 <li>Lambda Expressions</li>
@@ -40,6 +41,7 @@
 <li>Streams</li>
 <li>This vs Super</li>
 <li>Threads</li>
+<li><a href="https://github.com/sebastianchristopher/toDoAppJava/wiki/Type-Casting">Type Casting</a></li>
 <li><i>Variables</i></li>
 </ul>
 </details>
@@ -60,5 +62,5 @@
 - Hamcrest
 - [Mockito](https://github.com/sebastianchristopher/acebook-ePact/wiki/Mockito)
 - [Spark](https://github.com/sebastianchristopher/toDoAppJava/wiki/Adding-Spark-and-Velocity)
-- SQLite
+- [sql2o](https://github.com/sebastianchristopher/toDoAppJava/wiki/Database-Integration)
 - [Velocity](https://github.com/sebastianchristopher/toDoAppJava/wiki/Adding-Spark-and-Velocity)
