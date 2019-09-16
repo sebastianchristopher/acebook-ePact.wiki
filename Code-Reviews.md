@@ -1,6 +1,9 @@
 ## Code Review #1 - ToDoList app
 ### Sprint 2, day 2 - Thursday 12 September - mid-afternoon
 
+**CHALLENGE:**
+- [ToDoList app](https://github.com/sebastianchristopher/toDoAppJava/blob/master/README.md)
+
 **ACTIONS:**
 - Eloise - **All team members to share code** on GitHub so we can further compare code in our own time
 
