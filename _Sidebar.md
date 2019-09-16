@@ -58,5 +58,6 @@
 - IntelliJ
 - Hamcrest
 - [Mockito](https://github.com/sebastianchristopher/acebook-ePact/wiki/Mockito)
-- Spark
+- [Spark](https://github.com/sebastianchristopher/toDoAppJava/wiki/Adding-Spark-and-Velocity)
 - SQLite
+- [Velocity](https://github.com/sebastianchristopher/toDoAppJava/wiki/Adding-Spark-and-Velocity)
