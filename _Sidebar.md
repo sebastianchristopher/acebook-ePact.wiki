@@ -1,5 +1,6 @@
 <summary>
-<h1>Java Concepts</h1></summary>
+<h1>Java Concepts</h1><h4>N.B. Basics in <i>italics</i></h4>
+</summary>
 <details>
 <br>
 <ul>
