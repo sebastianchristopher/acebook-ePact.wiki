@@ -1,1 +1,53 @@
-Retros
+# Retro - Sprint #1
+
+![retro1](https://raw.githubusercontent.com/wiki/sebastianchristopher/acebook-ePact/images/first_retro_rotate.jpg)
+
+Goals achieved:
+```
+* Install JDK and Maven
+* Set up IDE
+* Create and run a simple Hello World project
+* Familiarise ourselves with Java through self-led learning
+* TDD the FizzBuzz kata in Java
+```
+Difficulties encountered:
+```
+* "Pairing" in a three is quite difficult - look at ways of overcoming this in tomorrow's standup
+* Debugging - try to do a lot more printing for visibility
+```
+
+# Retro - Sprint #2
+
+![Retro 1](https://i.imgur.com/Td2ZjX8l.jpg) 
+
+Goals achieved:
+```
+* TDD Airport
+* Hello World in Spark
+* CRUD app in Spark (WIP)
+```
+Difficulties encountered:
+```
+* Mocking and Stubbing (Mockito)
+* Being stuck on the Airport Challenge
+```
+
+![Retro 2](https://i.imgur.com/vaK9S2Rl.jpg)
+
+Next goals:
+```
+* Finish Spark CRUD app with DB integration
+* JSON hello world
+* Review Trello card board for Acebook
+```
+
+![Retro 3](https://i.imgur.com/RJRYY0nl.jpg)
+
+Do more of:
+```
+* Carry on with code reviews!
+* If stuck for more than 5 minutes -> Ask for help
+* Pairing - use one codebase
+* Do knowledge sharing group discussions, when necessary
+* Add more to Wiki
+```
