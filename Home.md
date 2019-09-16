@@ -4,7 +4,7 @@
 
 This is week 8 and 9 of our Makers Apprenticeship course, in which we work as teams in an unfamiliar language. In our case, this language is **Java** ☕ and we'll also be using several other technologies with it, such as the **Spark** framework ✨.
 
-ePact is comprised of:
+[ePact](https://en.wikipedia.org/wiki/Epact) is comprised of:
 
 * [**E**loise](https://github.com/EloisePrasad) 
 
