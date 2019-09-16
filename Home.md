@@ -1,12 +1,12 @@
 ![ePact](https://raw.githubusercontent.com/wiki/sebastianchristopher/acebook-ePact/images/logo.png)
 
-# Welcome to the **acebook-ePact** wiki!
+# 👋 Welcome to the **acebook-ePact** wiki! 👋
 
-This is weeks 8 and 9 of our Makers Apprenticeship course, in which we work as teams in an unfamiliar language. In our case, this language is **Java** and we'll also be using several other technologies with it, such as the **Spark** framework.
+This is weeks 8 and 9 of our Makers Apprenticeship course, in which we work as teams in an unfamiliar language. In our case, this language is **Java** ☕ and we'll also be using several other technologies with it, such as the **Spark** framework ✨.
 
 ePact is comprised of:
 
-* [**E**loise](https://github.com/EloisePrasad)
+* [**E**loise](https://github.com/EloisePrasad) 
 
 * [**P**aris](https://github.com/ParisaTork)
 
