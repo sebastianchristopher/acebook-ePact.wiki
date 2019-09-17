@@ -29,6 +29,7 @@ Examples of interfaces in real life (think **buttons**):
 - An interface is a commitment/'contract' that the method signatures and variables in the interface constants (if you defined any) will not change.
 - So consequently, you can create an interface and use it and you'll know that provided you stick to what's in that interface, the code isn't going to change and you're not gonna be breaking code anywhere.
 - In Java, a class can only inherit from its super class. Therefore, interfaces are a good way of implementing inheritance to make up for Java's shortcomings.
+- In Java, multiple inheritance is only possible by inheriting several interfaces.
 
 # How do we use Interfaces in IntelliJ and Java?
 
