@@ -20,7 +20,7 @@
 <li>Generics</li>
 <li>Inheritance</li>
 <li>Inner Classes</li>
-<li><a href="https://github.com/sebastianchristopher/toDoAppJava/wiki/Interfaces">Interfaces</a></li>
+<li><a href="https://github.com/sebastianchristopher/toDoAppJava/wiki/Interfaces">Interfaces (Chris)</a></li>
 <li>Java Networking</li>
 <li><i>Keywords and Expressions<i></li>
 <li>Lambda Expressions</li>
