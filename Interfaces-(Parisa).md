@@ -45,6 +45,8 @@ Examples of interfaces in real life (think **buttons**):
 
 ![I 3](https://i.imgur.com/OyFwQCp.png)
 
+![I 4](https://i.imgur.com/iDNsLhH.png)
+
 
 Bibliography:
 - [Oracle - What Is an Interface?](https://docs.oracle.com/javase/tutorial/java/concepts/interface.html)
