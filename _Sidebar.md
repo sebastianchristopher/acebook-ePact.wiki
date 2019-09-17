@@ -21,6 +21,7 @@
 <li>Inheritance</li>
 <li>Inner Classes</li>
 <li><a href="https://github.com/sebastianchristopher/toDoAppJava/wiki/Interfaces">Interfaces (Chris)</a></li>
+<li><a href="https://github.com/sebastianchristopher/acebook-ePact/wiki/Interfaces-(Parisa)">Interfaces (Parisa)</a></li>
 <li>Java Networking</li>
 <li><i>Keywords and Expressions<i></li>
 <li>Lambda Expressions</li>
