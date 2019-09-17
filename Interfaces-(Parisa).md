@@ -39,10 +39,11 @@ Examples of interfaces in real life (think **buttons**):
 
 ![I 1](https://i.imgur.com/QiJtja0.png)
 
-4. Import methods from your interface into your class - **Right-Click -> Generate -> Implement Methods -> Ok
+4. Import methods from your interface into your class - **Right-Click -> Generate -> Implement Methods -> Ok**
 
+![I 2](https://i.imgur.com/ray2iwE.png)
 
-
+![I 3](https://i.imgur.com/OyFwQCp.png)
 
 
 Bibliography:
