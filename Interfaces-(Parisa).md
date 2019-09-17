@@ -16,6 +16,18 @@ Examples of interfaces in real life (think **buttons**):
 
 # How do we use Interfaces in IntelliJ and Java?
 
+1. Have a class you want to create an interface for
+
+2. Create an interface - Java Class -> Interface -> Naming Convention for Interfaces (I + name of interface)
+
+![Interface 1](https://i.imgur.com/pKcLPYq.png)
+
+![Interface 2](https://imgur.com/WJbEn2Q)
+
+![Interface 3](https://imgur.com/NVcbCkJ)
+
+
+
 
 
 Bibliography:
