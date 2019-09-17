@@ -13,6 +13,13 @@ Examples of interfaces in real life (think **buttons**):
   - You press the "play" and "pause" buttons to play and pause your music.
 - **Google Search Engine Bar** (interface between you and Google Search Engine)
   - You type and submit information into the search engine bar to the Google Search Engine.
+- **Printer GUI** (interface between you and the printer)
+  - You press 'print' and 'scan' to print and scan pages with your printer.
+- **TV Remote** (interface between you and the TV)
+  - You press the volume buttons to control the level of sound of your TV.
+- **Web Browser** e.g. Chrome (interface between you and web pages)
+  - You use the URL bar and the back/forward/reload buttons to interact with web pages.
+
 
 # How do we use Interfaces in IntelliJ and Java?
 
@@ -34,5 +41,6 @@ Examples of interfaces in real life (think **buttons**):
 
 Bibliography:
 - [Oracle - What Is an Interface?](https://docs.oracle.com/javase/tutorial/java/concepts/interface.html)
+- [Xerox - 35 Interface Innovations that Rocked Our World](https://www.xerox.com/en-us/insights/user-interface-examples)
 
 
