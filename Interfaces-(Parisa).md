@@ -55,7 +55,7 @@ Examples of interfaces in real life (think **buttons**):
 
 # Things to watch out for
 
-- If you don't implement all the methods + their correct parameters from the interface, your class will go red
+- If you don't implement all the methods (with their appropriate parameters and return types) from the interface, your class will go red
 
 
 Bibliography:
