@@ -74,7 +74,7 @@ It worked! :)
 # Things to watch out for
 
 - If you don't implement all the methods (with their appropriate parameters and return types) from the interface, your class will go red (unless it's abstract). If you know how interfaces work, that rigidity is probably something you want. 
-- In **Test your class's functionality in a separate Main file**, note that you can't instantiate your object from the interface. You set the interface for your object (ITelephone epactPhone) and then instantiate the object from the class (epactPhone = new DeskPhone(123456);
+- In **Test your class's functionality in a separate Main file**, note that you can't instantiate your object from the interface. You set the interface for your object (ITelephone epactPhone) and then instantiate the object from the class that uses your interface (epactPhone = new DeskPhone(123456);
 
 
 Bibliography:
