@@ -43,7 +43,7 @@ Examples of interfaces in real life (think **buttons**):
 
 ![Interface 3](https://i.imgur.com/NVcbCkJ.png)
 
-3. Implement the interface into your class e.g. public class DeskPhone implements ITelephone
+3. Implement the interface into your class e.g. public class DeskPhone implements ITelephone **N.B.** you must @Override the methods of an interface in your class
 
 ![I 1](https://i.imgur.com/QiJtja0.png)
 
@@ -71,7 +71,7 @@ It worked! :)
 
 # Things to watch out for
 
-- If you don't implement all the methods (with their appropriate parameters and return types) from the interface, your class will go red. If you know how interfaces work, that rigidity is probably something you want. 
+- If you don't implement all the methods (with their appropriate parameters and return types) from the interface, your class will go red (unless it's abstract). If you know how interfaces work, that rigidity is probably something you want. 
 - In **Test your class's functionality in a separate Main file**, note that you can't instantiate your object from the interface. You set the interface for your object (ITelephone epactPhone) and then instantiate the object from the class (epactPhone = new DeskPhone(123456);
 
 
