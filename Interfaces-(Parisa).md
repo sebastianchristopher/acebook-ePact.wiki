@@ -71,7 +71,7 @@ It worked! :)
 
 # Things to watch out for
 
-- If you don't implement all the methods (with their appropriate parameters and return types) from the interface, your class will go red. If you know how interfaces work, that rigidity is probably something what you want. 
+- If you don't implement all the methods (with their appropriate parameters and return types) from the interface, your class will go red. If you know how interfaces work, that rigidity is probably something you want. 
 
 
 Bibliography:
