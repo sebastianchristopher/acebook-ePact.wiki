@@ -20,6 +20,10 @@ Examples of interfaces in real life (think **buttons**):
 - **Web Browser** e.g. Chrome (interface between you and web pages)
   - You use the URL bar and the back/forward/reload buttons to interact with web pages.
 
+# Why use Interfaces in Java?
+
+- An interface is a commitment/'contract' that the method's signatures and that those variables in the interface constants if you defined any will not change.
+- So consequently, you can create an interface and use it and you'll know that provided you stick to what's in that interface, the code isn't going to change and you're not gonna be breaking code anywhere.
 
 # How do we use Interfaces in IntelliJ and Java?
 
