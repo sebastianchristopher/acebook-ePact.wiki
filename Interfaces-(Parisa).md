@@ -35,7 +35,13 @@ Examples of interfaces in real life (think **buttons**):
 
 ![Interface 3](https://i.imgur.com/NVcbCkJ.png)
 
-3. 
+3. Implement the interface into your class e.g. public class DeskPhone implements ITelephone
+
+![I 1](https://i.imgur.com/QiJtja0.png)
+
+4. Import methods from your interface into your class - **Right-Click -> Generate -> Implement Methods -> Ok
+
+
 
 
 
