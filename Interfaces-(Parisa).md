@@ -1,6 +1,6 @@
 # Long story short
 
-Interface = an unchangeable set of methods a class can inherit
+Interface = an unchangeable set of methods that a class can inherit
 
 # Background
 
