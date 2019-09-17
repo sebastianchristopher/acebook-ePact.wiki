@@ -20,7 +20,7 @@ Examples of interfaces in real life (think **buttons**):
 
 ![Desk Phone 1](https://i.imgur.com/TEXKazI.png)
 
-2. Create an interface - Java Class -> Interface -> Naming Convention for Interfaces (I + name of interface) e.g. ITelephone
+2. Create an interface - **Java Class -> Interface -> Naming Convention for Interfaces (I + name of interface)** e.g. ITelephone
 
 ![Interface 1](https://i.imgur.com/pKcLPYq.png)
 
@@ -28,7 +28,7 @@ Examples of interfaces in real life (think **buttons**):
 
 ![Interface 3](https://i.imgur.com/NVcbCkJ.png)
 
-
+3. 
 
 
 
