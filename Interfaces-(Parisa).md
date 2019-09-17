@@ -53,9 +53,17 @@ Examples of interfaces in real life (think **buttons**):
 
 ![I 5](https://i.imgur.com/qPjalCF.png)
 
-5. Customise functionality/method bodies in your class
+5. Customise method bodies/add functionality to your class
 
 ![I 6](https://i.imgur.com/nFN4Fik.png)
+
+6. Test your class's functionality in a separate Main file
+
+![I 7](https://i.imgur.com/dWDDr8v.png)
+
+![I 8](https://i.imgur.com/UYxezT7.png)
+
+It worked! :)
 
 # Things to watch out for
 
