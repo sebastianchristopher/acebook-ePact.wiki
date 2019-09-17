@@ -1,3 +1,7 @@
+# Long story short
+
+Interface = an unchangeable set of methods a class can inherit
+
 # Background
 
 As you've already learned, objects define their interaction with the outside world through the methods that they expose. 
