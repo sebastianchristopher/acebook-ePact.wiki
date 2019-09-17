@@ -53,5 +53,6 @@ Examples of interfaces in real life (think **buttons**):
 Bibliography:
 - [Oracle - What Is an Interface?](https://docs.oracle.com/javase/tutorial/java/concepts/interface.html)
 - [Xerox - 35 Interface Innovations that Rocked Our World](https://www.xerox.com/en-us/insights/user-interface-examples)
+- [Tim Buchalka - Java Programming Masterclass for Software Developers](https://www.udemy.com/java-the-complete-java-developer-course/learn/lecture/3705710#overview)
 
 
