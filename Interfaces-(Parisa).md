@@ -22,9 +22,9 @@ Examples of interfaces in real life (think **buttons**):
 
 ![Interface 1](https://i.imgur.com/pKcLPYq.png)
 
-![Interface 2](https://imgur.com/WJbEn2Q)
+![Interface 2](https://i.imgur.com/WJbEn2Q.png)
 
-![Interface 3](https://imgur.com/NVcbCkJ)
+![Interface 3](https://i.imgur.com/NVcbCkJ.png)
 
 
 
