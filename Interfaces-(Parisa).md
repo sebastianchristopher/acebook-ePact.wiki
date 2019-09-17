@@ -53,6 +53,10 @@ Examples of interfaces in real life (think **buttons**):
 
 ![I 5](https://i.imgur.com/qPjalCF.png)
 
+# Things to watch out for
+
+- If you don't implement all the methods + their correct parameters from the interface, your class will go red
+
 
 Bibliography:
 - [Oracle - What Is an Interface?](https://docs.oracle.com/javase/tutorial/java/concepts/interface.html)
