@@ -53,6 +53,10 @@ Examples of interfaces in real life (think **buttons**):
 
 ![I 5](https://i.imgur.com/qPjalCF.png)
 
+5. Customise functionality/method bodies in your class
+
+![I 6](https://i.imgur.com/nFN4Fik.png)
+
 # Things to watch out for
 
 - If you don't implement all the methods (with their appropriate parameters and return types) from the interface, your class will go red
