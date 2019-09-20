@@ -52,6 +52,7 @@
 
 # Team Tools
 - [Pairer](https://epact-pairer.herokuapp.com/)
+- [Trello](https://trello.com/b/htkjxgJf/acebook-epact-java-spark)
 
 # Team Workflow
 - [Code Reviews](https://github.com/sebastianchristopher/acebook-ePact/wiki/Code-Reviews)
