@@ -47,11 +47,6 @@
 </ul>
 </details>
 
-# Fun
-- [Experiences](https://github.com/sebastianchristopher/acebook-ePact/wiki/Experiences)
-- [Java Forever and Ever](https://www.youtube.com/watch?v=RnqAXuLZlaE&t=1s)
-- [Grandpa in My Pocket](https://www.youtube.com/watch?v=6oeoLnwtMZ4)
-
 # Project Information
 - [Setup](https://github.com/sebastianchristopher/acebook-ePact/blob/master/README.md)
 
@@ -72,3 +67,8 @@
 - [Spark](https://github.com/sebastianchristopher/toDoAppJava/wiki/Adding-Spark-and-Velocity)
 - [sql2o](https://github.com/sebastianchristopher/toDoAppJava/wiki/Database-Integration)
 - [Velocity](https://github.com/sebastianchristopher/toDoAppJava/wiki/Adding-Spark-and-Velocity)
+
+# Fun
+- [Experiences](https://github.com/sebastianchristopher/acebook-ePact/wiki/Experiences)
+- [Java Forever and Ever](https://www.youtube.com/watch?v=RnqAXuLZlaE&t=1s)
+- [Grandpa in My Pocket](https://www.youtube.com/watch?v=6oeoLnwtMZ4)
