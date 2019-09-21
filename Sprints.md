@@ -80,14 +80,14 @@ Goals: Start our Acebook app
 
 * Day one:
 ```
-Morning: Plan app, prioritise features, ToDo class pairing
-Afternoon: ToDo class pairing, SQL bug, check-in and strategy if bug not fixed
+Morning: Plan app, prioritise features, ToDo class and interfaces pairing
+Afternoon: ToDo class and interfaces pairing, SQL bug, check-in and strategy if bug not fixed
 ```
 
 * Day two:
 ```
-Morning: 
-Afternoon: 
+Morning: ToDo DAO pairing, late-afternoon bug
+Afternoon: Several bugs 
 ```
 
 ### [RETRO - SPRINT #4]
