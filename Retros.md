@@ -70,3 +70,21 @@ Difficulties encountered:
 ```
 * 
 ```
+
+# Retro - [Sprint #4](#sprint4)
+
+![Retro 4](https://i.imgur.com/99Wl8Yyl.jpg)
+
+Goals achieved:
+```
+* 
+```
+Next goals:
+```
+* 
+```
+
+Difficulties encountered:
+```
+* 
+```
