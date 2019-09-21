@@ -49,33 +49,39 @@ Understanding MVC in Java:
 ### [RETRO - SPRINT #2](https://github.com/sebastianchristopher/acebook-ePact/wiki/Retros#sprint2) 
 
 ## Third two-day sprint
-Goals:
+Goals: Build a CRUD app with Spark, working with databases, JSON 'Hello World', Review Card Board (Eloise)
 
 ### MORNING STANDUPS and AFTERNOON CHECK-INS:
 
-* Day one:
+* Day one: Remote Standup
 ```
-Morning: 
-Afternoon: 
+Morning and Afternoon: CRUD app with Spark 
 ```
 
 * Day two:
 ```
-Morning: 
-Afternoon: 
+Morning: Research our individual topics
+Afternoon: Present our individual topics
 ```
+
+Topic assignment: 
+- Tuyet - [Sessions](https://docs.google.com/document/d/1Jeq798h06nSfU3vCwa0qRqPNEYUjUjHL8jNPE-FB1uY/edit)
+- Eloise - [DAO Objects](https://github.com/sebastianchristopher/toDoAppJava/wiki/Data-Access-Objects)
+- Parisa - [Interfaces](https://github.com/sebastianchristopher/acebook-ePact/wiki/Interfaces-(Parisa))
+- Alex - [sql2o](https://github.com/sebastianchristopher/toDoAppJava/wiki/Database-Integration)
+- Chris - How all of the above topics fit together
 
 ### [RETRO - SPRINT #3]
 
 ## Fourth two-day sprint
-Goals:
+Goals: Start our Acebook app
 
 ### MORNING STANDUPS and AFTERNOON CHECK-INS:
 
 * Day one:
 ```
-Morning: 
-Afternoon: 
+Morning: Plan app, prioritise features, ToDo class pairing
+Afternoon: ToDo class pairing, SQL bug, check-in and strategy if bug not fixed
 ```
 
 * Day two:
