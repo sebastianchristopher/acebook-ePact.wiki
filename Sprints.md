@@ -71,7 +71,7 @@ Topic assignment:
 - Alex - [sql2o](https://github.com/sebastianchristopher/toDoAppJava/wiki/Database-Integration)
 - Chris - How all of the above topics fit together
 
-### [RETRO - SPRINT #3]
+### [RETRO - SPRINT #3](https://github.com/sebastianchristopher/acebook-ePact/wiki/Retros#sprint3)
 
 ## Fourth two-day sprint
 Goals: Start our Acebook app
@@ -90,4 +90,4 @@ Morning: ToDo DAO pairing, late-afternoon bug
 Afternoon: Several bugs 
 ```
 
-### [RETRO - SPRINT #4]
+### [RETRO - SPRINT #4](https://github.com/sebastianchristopher/acebook-ePact/wiki/Retros#sprint4)
