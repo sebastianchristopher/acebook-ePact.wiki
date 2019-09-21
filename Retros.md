@@ -53,22 +53,27 @@ Do more of:
 ```
 # Retro - [Sprint #3](#sprint3)
 
-![Retro 3 - liked/struggled](https://i.imgur.com/15NTAqWl.jpg)
+![Retro 3 - liked/struggled](https://i.imgur.com/m0xSQ8Al.jpg)
 
 Goals achieved:
 ```
-* 
+* Build a CRUD app with Spark
+* Working with databases
+* JSON 'Hello World'(Chris)
+* Review Card Board (Eloise)
 ```
 Next goals:
 ```
-* 
+* start our Acebook/ToDo app
 ```
 
 ![Retro 3 - learned](https://i.imgur.com/15NTAqWl.jpg)
 
 Difficulties encountered:
 ```
-* 
+* Time management
+* Sessions
+* Increase in mental/intellectual workload
 ```
 
 # Retro - [Sprint #4](#sprint4)
@@ -77,14 +82,15 @@ Difficulties encountered:
 
 Goals achieved:
 ```
-* 
+* Started Acebook / ToDo app
 ```
 Next goals:
 ```
-* 
+* Improve front-end
+* Integration testing
 ```
 
 Difficulties encountered:
 ```
-* 
+* Bugs
 ```
