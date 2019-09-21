@@ -51,3 +51,22 @@ Do more of:
 * Do knowledge sharing group discussions, when necessary
 * Add more to Wiki
 ```
+# Retro - [Sprint #3](#sprint3)
+
+![Retro 3 - liked/struggled](https://i.imgur.com/15NTAqWl.jpg)
+
+Goals achieved:
+```
+* 
+```
+Next goals:
+```
+* 
+```
+
+![Retro 3 - learned](https://i.imgur.com/15NTAqWl.jpg)
+
+Difficulties encountered:
+```
+* 
+```
